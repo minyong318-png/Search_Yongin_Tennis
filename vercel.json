@@ -1,17 +1,14 @@
 {
   "version": 2,
-  "builds": [
-    {
-      "src": "api/tennis.py",
-      "use": "@vercel/python"
-    },
-    {
-      "src": "api/check.py",
-      "use": "@vercel/python"
+  "functions": {
+    "api/tennis.py": {
+      "runtime": "python3.9"
     }
-  ],
+  },
   "routes": [
-    { "src": "/tennis", "dest": "/api/tennis.py" },
-    { "src": "/api/check", "dest": "/api/check.py" }
+    {
+      "src": "/tennis",
+      "dest": "/api/tennis.py"
+    }
   ]
 }
