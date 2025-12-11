@@ -10,7 +10,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # 상위 디렉토리를 import 경로에 추가
 sys.path.append(os.path.join(BASE_DIR, ".."))
 
-from yongin.tennis_core import run_all
+from api.yongin.tennis_core import run_all
 
 
 # 템플릿 경로
